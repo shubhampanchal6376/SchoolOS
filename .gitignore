@@ -1,0 +1,18 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+.venv/
+env/
+
+# IDE settings
+.vscode/
+
+# Sensitive/local data
+school_data.json
+
+# OS files
+.DS_Store
+Thumbs.db
